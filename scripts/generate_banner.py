@@ -9,9 +9,8 @@ from __future__ import annotations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "assets" / "hero-kolcy.svg"
+OUT = ROOT / "assets" / "hero-kolcy-v2.svg"
 
-FONT_SANS = "'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif"
 FONT_SERIF = "'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif"
 FONT_MONO = "'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace"
 
@@ -21,8 +20,8 @@ HEIGHT = 360
 
 def svg() -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">kolcy — Java 后端 / RAG / AI Agents</title>
-  <desc id="hero-desc">深蓝与铜色的个人主页横幅：kolcy，Java 后端方向，关注 RAG 与 AI Agents。37 条离线测试、135 帧确定性轨迹与软件著作权 2025SR2541132。</desc>
+  <title id="hero-title">kolcy — Java 后端 / RAG / 游戏 AI</title>
+  <desc id="hero-desc">深蓝与铜色的个人主页横幅：kolcy，写 Java 后端，也把《蔚蓝》做成一个逐帧可控的强化学习环境。</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -183,34 +182,18 @@ def svg() -> str:
   <!-- Intro -->
   <g>
     <line x1="64" y1="61" x2="101" y2="61" stroke="#D9A089" stroke-opacity="0.85" stroke-width="1.4"/>
-    <text x="116" y="66" font-family="{FONT_MONO}" font-size="13.5" font-weight="600" letter-spacing="2.6" fill="#D9A089">JAVA BACKEND · RAG · AI AGENTS</text>
+    <text x="116" y="66" font-family="{FONT_MONO}" font-size="13.5" font-weight="600" letter-spacing="2.6" fill="#D9A089">JAVA BACKEND · RAG · GAME AI</text>
 
     <text x="57" y="159" font-family="Georgia, 'Times New Roman', serif" font-size="108" font-style="italic" fill="#F2F6FA" letter-spacing="0.2">kolcy</text>
 
-    <text x="64" y="209" font-family="{FONT_SERIF}" font-size="27" font-weight="500" fill="#E4EDF5">把检索做准，把系统做稳。</text>
-
-    <circle cx="69" cy="238" r="3.6" fill="#D9A089"/>
-    <text x="84" y="244" font-family="{FONT_SANS}" font-size="16" fill="#8FA4B9">南京 · 计算机科学与技术 · 2028 届 · 可实习</text>
+    <text x="64" y="209" font-family="{FONT_SERIF}" font-size="27" font-weight="500" fill="#E4EDF5">写后端，也教 AI 玩《蔚蓝》。</text>
   </g>
 
-  <!-- Evidence strip -->
+  <!-- Now strip -->
   <g>
-    <line x1="64" y1="276" x2="700" y2="276" stroke="url(#statRule)" stroke-width="1"/>
-
-    <g font-family="{FONT_MONO}">
-      <text x="64" y="313" font-size="25" font-weight="600" fill="#F2F6FA">37</text>
-      <text x="64" y="334" font-size="10.5" letter-spacing="1.5" fill="#7F95AA">OFFLINE TESTS</text>
-
-      <line x1="194" y1="292" x2="194" y2="336" stroke="#B8CBDD" stroke-opacity="0.14"/>
-
-      <text x="222" y="313" font-size="25" font-weight="600" fill="#F2F6FA">135</text>
-      <text x="222" y="334" font-size="10.5" letter-spacing="1.5" fill="#7F95AA">FRAMES · DETERMINISTIC</text>
-
-      <line x1="418" y1="292" x2="418" y2="336" stroke="#B8CBDD" stroke-opacity="0.14"/>
-
-      <text x="446" y="312" font-size="19.5" font-weight="600" fill="#F2F6FA" letter-spacing="0.2">2025SR2541132</text>
-      <text x="446" y="334" font-size="10.5" letter-spacing="1.5" fill="#7F95AA">SOFTWARE COPYRIGHT</text>
-    </g>
+    <line x1="64" y1="274" x2="700" y2="274" stroke="url(#statRule)" stroke-width="1"/>
+    <text x="64" y="303" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="2.2" fill="#D9A089">CURRENTLY</text>
+    <text x="64" y="335" font-family="{FONT_SERIF}" font-size="23" font-weight="500" fill="#E4EDF5">在给《蔚蓝》造一个逐帧可控的 RL 环境</text>
   </g>
 
   <!-- Quiet closure -->
@@ -224,7 +207,7 @@ def svg() -> str:
 
 def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(svg(), encoding="utf-8")
+    OUT.write_text(svg(), encoding="utf-8", newline="\n")
     print(f"Wrote {OUT} ({OUT.stat().st_size:,} bytes)")
 
 

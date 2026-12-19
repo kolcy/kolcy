@@ -1,35 +1,36 @@
 <p align="center">
-  <img src="./assets/hero-kolcy.svg" alt="kolcy — Java 后端 / RAG / AI Agents" width="100%" />
+  <img src="./assets/hero-kolcy-v2.svg" alt="kolcy — 写后端，也教 AI 玩《蔚蓝》。" width="100%" />
 </p>
 
-> 我的工程习惯：先测量，再修改，用可复现的测试固定结论。  
-> 我在南京审计大学金审学院读计算机科学与技术（2028 届），方向是 Java 后端。
+<p align="center">
+  <a href="mailto:2312118085@qq.com"><img src="https://img.shields.io/badge/Email-2312118085%40qq.com-0B1626?style=for-the-badge&logo=gmail&logoColor=D9A089&labelColor=132A44" alt="Email"></a>
+  <a href="https://github.com/kolcy"><img src="https://img.shields.io/badge/GitHub-kolcy-0B1626?style=for-the-badge&logo=github&logoColor=white&labelColor=132A44" alt="GitHub"></a>
+  <a href="https://github.com/kolcy/celeste-ai"><img src="https://img.shields.io/badge/Celeste_AI-repo-0B1626?style=for-the-badge&logo=github&logoColor=white&labelColor=132A44" alt="Celeste AI"></a>
+  <a href="https://github.com/kolcy/rag-kit"><img src="https://img.shields.io/badge/rag--kit-repo-0B1626?style=for-the-badge&logo=github&logoColor=white&labelColor=132A44" alt="rag-kit"></a>
+</p>
 
-## 01 / 精选项目
+### Hi, I'm kolcy 👋
 
-### [rag-kit](https://github.com/kolcy/rag-kit) — 本地 RAG 引擎
-`Java 17` `Spring Boot 3.5` `MySQL 8` `Ollama`
+在南京读书，写 Java 后端，也折腾 RAG 和游戏 AI。  
+喜欢可靠的系统、可复现的实验，以及那些“要不试着做一下”的奇怪想法。
 
-不依赖云端 API 的检索增强问答最小实现：文档切块 → bge-m3 向量化 → 余弦 Top-K → 双提示词编排 → 本地模型作答。检索阈值 **0.55** 由实测相似度分布标定；命中与未命中都调用模型，只切换 system prompt；**37 条离线测试**不依赖 MySQL 与 Ollama 即可运行。软件著作权 `2025SR2541132`（共同著作权人）。
+- 🔭 现在在写 **[Celeste AI](https://github.com/kolcy/celeste-ai)**：一个逐帧可控的《蔚蓝》强化学习环境
+- 🧪 也在打磨 **[rag-kit](https://github.com/kolcy/rag-kit)**：数据不出本机的本地 RAG 引擎
+- 🌱 正在补 JVM / JUC，也在学怎么让 agent 真的过图
+- 🎮 不写代码时：Celeste、独立游戏、开发工具
 
-[查看项目 →](https://github.com/kolcy/rag-kit)　·　[设计决策 →](https://github.com/kolcy/rag-kit#设计决策)
+## Stack
 
-### [Celeste AI](https://github.com/kolcy/celeste-ai) — 逐帧游戏 AI 环境
-`Python` `C#` `Everest` `Reinforcement Learning`
+<p align="center">
+  <img src="./assets/stack.svg" alt="技术栈：Java、Spring Boot、MySQL、Redis、Maven、Python、C#、Ollama、Git、Linux" width="100%" />
+</p>
 
-目标：让 AI 从零学会玩《蔚蓝》。不是录屏脚本，而是真正的逐帧控制：Python 决定游戏时间，没有指令时游戏完全冻结。通过 TCP 注入输入、冻结 / 单步，把单个房间变成可复现的实验环境——同一串 **135 帧**动作连跑三次，轨迹 MD5 完全一致。
+## GitHub
 
-[查看项目 →](https://github.com/kolcy/celeste-ai)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kolcy&layout=compact&langs_count=3&hide=html,powershell&bg_color=0B1626&title_color=D9A089&text_color=E4EDF5&border_color=243447&hide_border=false&border_radius=18&card_width=440&disable_animations=true" alt="Most used languages across my public repositories" width="440" />
+</p>
 
-## 02 / 技术栈
-
-**后端**　`Java` `Spring Boot` `Spring Security` `MyBatis` `JPA`  
-**数据**　`MySQL` `Redis`  
-**AI**　`RAG` `Ollama` `bge-m3` `Embedding`  
-**工具**　`Git` `Maven` `Linux` `Python` `C#`
-
-## 03 / 联系
-
-正在寻找 Java 后端实习机会。现居南京，可立即到岗；学期内每周 4 天，假期全职。
-
-[2312118085@qq.com](mailto:2312118085@qq.com)　·　[GitHub](https://github.com/kolcy)
+<p align="center">
+  <sub>想聊技术、游戏或 AI？<a href="mailto:2312118085@qq.com">发封邮件</a>。 · See you above the clouds.</sub>
+</p>
